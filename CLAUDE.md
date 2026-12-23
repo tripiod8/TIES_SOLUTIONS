@@ -1,6 +1,6 @@
 @AGENTS.md
 
-# Tyler's Corner
+# Ties Solutions
 
 A personal Android app for one user: today view, training log, study log and kanban.
 Tyler owns product and architecture decisions and reviews every change. Claude writes most of the code.

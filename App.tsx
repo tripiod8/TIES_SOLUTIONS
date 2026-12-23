@@ -47,7 +47,7 @@ export default function App() {
   return (
     <View style={styles.screen}>
       <StatusBar style="light" />
-      <Text style={styles.title}>Tyler's Corner</Text>
+      <Text style={styles.title}>Ties Solutions</Text>
       <Text style={styles.text}>The pipeline works. The fun part starts here.</Text>
 
       <View style={styles.version}>

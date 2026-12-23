@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Tyler's Corner",
-    "slug": "tylers-corner",
+    "name": "Ties Solutions",
+    "slug": "ties-solutions",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -14,7 +14,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.tripiod8.corner"
+      "package": "com.tripiod8.tiessolutions"
     },
     "plugins": [
       "expo-sqlite",
