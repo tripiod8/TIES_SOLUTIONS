@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Tyler's Corner",
-    "slug": "tylers-corner",
+    "name": "Ties Solutions",
+    "slug": "ties-solutions",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -14,7 +14,13 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.tripiod8.corner"
+      "package": "com.tripiod8.tiessolutions",
+      "permissions": [
+        "android.permission.READ_CALENDAR",
+        "android.permission.WRITE_CALENDAR",
+        "android.permission.READ_CALENDAR",
+        "android.permission.WRITE_CALENDAR"
+      ]
     },
     "plugins": [
       "expo-sqlite",
@@ -24,6 +30,16 @@
     ],
     "runtimeVersion": {
       "policy": "appVersion"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "edc53a28-0f85-446a-bf1a-f072a20afb74"
+      }
+    },
+    "owner": "ties-solutions",
+    "updates": {
+      "url": "https://u.expo.dev/edc53a28-0f85-446a-bf1a-f072a20afb74"
+    },
+    "ios": {}
   }
 }

@@ -1,4 +1,4 @@
-# Tyler's Corner
+# Ties Solutions
 
 My all-in-one app: today, training, study and kanban. Expo and React Native, on Android.
 
